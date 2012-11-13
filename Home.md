@@ -1,1 +1,1 @@
-Welcome to the bower wiki!
+## [Wiki Table of Contents](_pages)
