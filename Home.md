@@ -1,2 +1,2 @@
-[[Mentiones]]
-[[Meeting Notes]]
+- [[Mentions]]
+- [[Meeting Notes]]
