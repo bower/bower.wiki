@@ -3,7 +3,7 @@
 [Notes](https://docs.google.com/document/d/1mvyvLn8gpzIjksTutNeSKzbee6HhQ01veFYdqTU4fv0/edit)
 
 
-## 2013-04-06
+## 2013-04-05
 
 [Notes](https://docs.google.com/document/d/1mvyvLn8gpzIjksTutNeSKzbee6HhQ01veFYdqTU4fv0/edit)  
 [Transcript](https://gist.github.com/danheberden/1ca27c22871e0cbd768c)
