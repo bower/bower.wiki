@@ -1,3 +1,10 @@
+Monday @ 9:30PM GMT
+
+## 2013-04-22
+
+[Notes](https://docs.google.com/document/d/1mvyvLn8gpzIjksTutNeSKzbee6HhQ01veFYdqTU4fv0/edit)  
+[Transcript](https://gist.github.com/danheberden/f8cb1239cef2638b92b7)
+
 ## 2013-04-12
 
 [Notes](https://docs.google.com/document/d/1mvyvLn8gpzIjksTutNeSKzbee6HhQ01veFYdqTU4fv0/edit)  
@@ -11,6 +18,5 @@
 ## 2013-02-20
 
 [Notes](https://docs.google.com/document/d/1mvyvLn8gpzIjksTutNeSKzbee6HhQ01veFYdqTU4fv0/edit)
-
 
 
