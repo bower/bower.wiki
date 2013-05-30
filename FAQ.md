@@ -24,4 +24,10 @@ There's no redundancy planned at the moment, as Bower just installs Git URLs. It
 
 #### Why is it called Bower?
 
-https://github.com/bower/bower/issues/514#issuecomment-18694460
+https://github.com/bower/bower/issues/514
+
+
+
+#### How was the logo made?
+
+https://gist.github.com/desandro/1c50118441f703f3f6e1
