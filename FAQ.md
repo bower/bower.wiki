@@ -33,6 +33,15 @@ https://github.com/bower/bower/issues/514
 https://gist.github.com/desandro/1c50118441f703f3f6e1
 
 
+
 #### Why do I get “command not found” after installation?
 
 See: http://stackoverflow.com/a/15850125/64949
+
+
+
+#### How can I use Bower with only `https://` and not `git://`?
+
+You might want to only use `https://` git urls in some environments where the `git://` protocol is blocked.
+
+See: http://stackoverflow.com/a/15684898/64949
