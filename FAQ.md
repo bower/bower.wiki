@@ -24,9 +24,11 @@ There's no redundancy planned at the moment, as Bower just installs Git URLs. It
 
 #### Why is it called Bower?
 
-https://github.com/bower/bower/issues/514
+Bower is named after the bowerbird. [Wikipedia explains:](http://en.wikipedia.org/wiki/Bowerbird)
 
+> They are renowned for their unique courtship behaviour, where males build a structure and decorate it with sticks and brightly coloured objects in an attempt to attract a mate.
 
+This video, [The Vogelkop Bowerbird: Nature's Great Seducer](http://www.youtube.com/watch?v=E1zmfTr2d4c), exhibits their enchanting behavior. As you'll see in the video, the bowerbird stashes leaves, bottle caps, berries, dung balls, mushroom heads, etc. This is essentially what Bower the project does - putting together a treasure trove of lots of goodies.
 
 #### How was the logo made?
 
