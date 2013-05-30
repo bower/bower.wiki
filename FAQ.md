@@ -32,7 +32,7 @@ This video, [The Vogelkop Bowerbird: Nature's Great Seducer](http://www.youtube.
 
 #### How was the logo made?
 
-https://gist.github.com/desandro/1c50118441f703f3f6e1
+See: https://gist.github.com/desandro/1c50118441f703f3f6e1
 
 
 
