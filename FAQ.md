@@ -31,3 +31,8 @@ https://github.com/bower/bower/issues/514
 #### How was the logo made?
 
 https://gist.github.com/desandro/1c50118441f703f3f6e1
+
+
+#### Why do I get “command not found” after installation?
+
+See: http://stackoverflow.com/a/15850125/64949
