@@ -40,8 +40,8 @@ See: http://stackoverflow.com/a/15850125/64949
 
 
 
-#### How can I use Bower with only `https://` and not `git://`?
+#### How can I use Bower with only `https://` urls and not `git://`?
 
-You might want to only use `https://` git urls in some environments where the `git://` protocol is blocked.
+You might want to use only `https://` git urls in some environments where the `git://` protocol is blocked.
 
 See: http://stackoverflow.com/a/15684898/64949
