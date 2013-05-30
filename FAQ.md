@@ -1,4 +1,4 @@
-## What distinguishes Bower from Jam, Volo or Ender? What does it do better?
+#### What distinguishes Bower from Jam, Volo or Ender? What does it do better?
 
 Bower is a lower level component than Jam, Volo, or Ender. These managers could consume Bower as a dependency.
 
@@ -8,10 +8,10 @@ Bower is working under the assumption that there is a single, common problem in 
 
 Bower offers a generic, unopinionated solution to the problem of package management, while exposing an API that can be consumed by a more opinionated build stack.
 
-## Volo is an arguably more established project and works with the GitHub search API. Will it take long for Bower to contain a decent number of packages?
+#### Volo is an arguably more established project and works with the GitHub search API. Will it take long for Bower to contain a decent number of packages?
 
 Bower (being a Git powered package manager) should, in theory, be capable of consuming every package that Volo does, with the additional benefit of supporting internal networks and other Git repositories not hosted on GitHub.
 
-## We recently saw what happened when the main npm registry went down. Is a single point of failure possible for Bower and if so, do you have redundancy planned?
+#### We recently saw what happened when the main npm registry went down. Is a single point of failure possible for Bower and if so, do you have redundancy planned?
 
 There's no redundancy planned at the moment, as Bower just installs Git URLs. It's up to the URL provider to establish redundancy.
