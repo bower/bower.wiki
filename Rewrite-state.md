@@ -24,7 +24,7 @@ Yes, every command has `offline` usage, even `install`, `update`, `search` and `
 Well I'm lying, the `register` command is the only one that can't be offline.
 
 - Improved programmatic usage
-  - Allows parallel execution of commands (via `config`, with the ability to change cwd with `config.cwd`)
+  - Allows parallel execution of commands (via `config`, with the ability to pass the cwd with `config.cwd`)
   - Allows passing specific config objects when running commands
   - Every command now emit events correctly (no longer emits repeated events and/or omits them)
 
@@ -49,7 +49,7 @@ Allows to specify the desired log level, including/excluding logging information
 
 - Only installs missing packages
 
-Previously installed all the packages, despite already being installed.
+Previously installed all the packages, despite some already being installed.
 
 - Prompts the user on conflict, with the option to persist choices to `bower.json`
 
