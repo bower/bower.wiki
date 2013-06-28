@@ -62,7 +62,7 @@ When a resolution is no longer needed, it will be automatically deleted.
 
 It previously installed the specified version despite other dependencies requiring other versions, leading to a broken project
 
-- Allows named packages when installing
+- Allows named endpoints when installing
 
 This allows to map packages to different names. For instance, `bower install backbone=backbone-amd#~1.0.0` will treat `backbone-amd` as `backbone`.
 
