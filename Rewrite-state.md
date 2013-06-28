@@ -56,7 +56,7 @@ Previously installed all the packages, despite already being installed.
 ![http://f.cl.ly/items/0118451z3P0B2Q1O0X1h/Screen%20Shot%202013-06-25%20at%209.23.55%20PM.png](http://f.cl.ly/items/0118451z3P0B2Q1O0X1h/Screen%20Shot%202013-06-25%20at%209.23.55%20PM.png)
 
 Choices are persisted to the `resolutions` key in your `bower.json`.   
-When a resolution is not longer needed, it will be automatically deleted.
+When a resolution is no longer needed, it will be automatically deleted.
 
 - Installing a specific package always finds the most suitable version, prompting on conflict
 
