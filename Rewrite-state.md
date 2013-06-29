@@ -99,8 +99,9 @@ It previously installed the specified version despite other dependencies requiri
 
 - Validates package before registering, guaranteeing that invalid packages are no longer registered
 
-
 ![http://f.cl.ly/items/0U1L042D1Y300L1m3c0w/Screen%20Shot%202013-06-28%20at%2010.03.07%20PM.png](http://f.cl.ly/items/0U1L042D1Y300L1m3c0w/Screen%20Shot%202013-06-28%20at%2010.03.07%20PM.png)
+
+Please note that server validation will be properly implemented once it gets rewritten.
 
 ## cache list (new)
 
@@ -144,6 +145,7 @@ It previously installed the specified version despite other dependencies requiri
 
 ## Other
 
+- Switch `fs` to `graceful-fs`
 - Complete the `bower-json` module implementation
 - Start the implementation of the `config` module in order to implement the config commands
 - Add commands completion
