@@ -7,16 +7,16 @@
 The new architecture will allow us to iterate much faster.   
 It will also increase the number of contributors due to code readability.
 
-For a more detailed overview of the architecture, please read the [rewrite](https://github.com/bower/bower/tree/rewrite) details.
+For a more detailed overview for the reasons and architecture behind the rewrite, please read its [details](https://github.com/bower/bower/tree/rewrite).
 
 - Much faster overall
 
 Please see [this](https://www.youtube.com/watch?feature=player_embedded&v=o9Xo_WFAyqg#t=1451s) video for a
-short demo.
+short demo. Please note that the CLI output is outdated.
 
 - Every command has `JSON` output if the `--json` or `-j` flag is used
 
-This makes very easy for external tools to parse bower output.
+This makes very easy for external tools to integrate with with Bower.
 
 - Offline usage with `--offline` or `-o` for every command
 
@@ -25,7 +25,7 @@ Well I'm lying, the `register` command is the only one that can't be offline.
 
 - Improved programmatic usage
   - Allows parallel execution of commands (via `config`, with the ability to pass the cwd with `config.cwd`)
-  - Allows passing specific config objects when running commands
+  - Allows passing different `config` for each command
   - Every command now emit events correctly (no longer emits repeated events and/or omits them)
 
 - Responsive output for some commands
@@ -45,7 +45,7 @@ Allows to specify the desired log level, including/excluding logging information
 
 ## install
 
-- You can now target `tags`, `branches` and `commit hashes` when installing `git` endpoints
+- You can now target non version `tags`, `branches` and `commit hashes` when installing `git` endpoints
 
 - Only installs missing packages
 
@@ -70,7 +70,6 @@ This allows to map packages to different names. For instance, `bower install bac
 
 ![http://f.cl.ly/items/2M3V2u02161i433m060f/Screen%20Shot%202013-06-15%20at%2011.30.49%20PM.png](http://f.cl.ly/items/2M3V2u02161i433m060f/Screen%20Shot%202013-06-15%20at%2011.30.49%20PM.png)
 
-
 - Bower now expands `tar` and `tar.gz` URLs and local files endpoints
 
 
@@ -83,7 +82,6 @@ This allows to map packages to different names. For instance, `bower install bac
 - Updating a specific package always finds the most suitable version, prompting on conflict
 
 It previously installed the specified version despite other dependencies requiring other versions, leading to a broken project
-
 
 - Bower now expands `tar` and `tar.gz` URLs and local files endpoints
 
