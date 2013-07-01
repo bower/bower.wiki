@@ -143,11 +143,11 @@ Please note that server validation will be properly implemented once it gets rew
 
 ## Other
 
-- Switch `fs` to `graceful-fs`
+- ~~Switch `fs` to `graceful-fs`~~
 - Complete the `bower-json` module implementation
 - Start the implementation of the `config` module in order to implement the config commands
 - Add commands completion
-- Add command aliases
+- ~~Add command aliases~~
 - Clear invalid links when running `bower cache clean`
 - Check for new package versions when running `bower list`
 - Add `config` settings for the cache, such as max size, max entries, etc
