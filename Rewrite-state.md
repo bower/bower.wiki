@@ -151,5 +151,7 @@ Please note that server validation will be properly implemented once it gets rew
 - Clear invalid links when running `bower cache clean`
 - ~~Check for new package versions when running `bower list`~~
 - Add `config` settings for the cache, such as max size, max entries, etc
+- Show the clone progress in the GitResolver when it takes too long (with `git clone --progress`)
+- Investigate why spawned `git` commands become orphan if the bower process exits
 - Add ability to clear runtime cache (for long-lived processes)
 - Resolve issues tagged with `rewrite`
