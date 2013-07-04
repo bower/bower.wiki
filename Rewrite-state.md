@@ -72,6 +72,9 @@ This allows to map packages to different names. For instance, `bower install bac
 
 - Bower now expands `tar` and `tar.gz` URLs and local files endpoints
 
+- Shows progress for packages that take too long to resolve
+
+![http://f.cl.ly/items/2n3T473m2g1q290k472I/Screen%20Shot%202013-07-04%20at%2011.59.32%20PM.png](http://f.cl.ly/items/2n3T473m2g1q290k472I/Screen%20Shot%202013-07-04%20at%2011.59.32%20PM.png)
 
 ## update
 
@@ -85,6 +88,7 @@ It previously installed the specified version despite other dependencies requiri
 
 - Bower now expands `tar` and `tar.gz` URLs and local files endpoints
 
+- Shows progress for packages that take too long to resolve
 
 ## info
 
