@@ -148,7 +148,7 @@ Please note that server validation will be properly implemented once it gets rew
 - Start the implementation of the `config` module in order to implement the config commands
 - Add commands completion
 - ~~Add command aliases~~
-- Clear invalid links when running `bower cache clean`
+- ~~Clear invalid links when running `bower cache clean`~~
 - ~~Check for new package versions when running `bower list`~~
 - Add `config` settings for the cache, such as max size, max entries, etc
 - Show the clone progress in the GitResolver when it takes too long (with `git clone --progress`)
