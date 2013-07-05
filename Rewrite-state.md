@@ -134,7 +134,7 @@ Please note that server validation will be properly implemented once it gets rew
 - config del
 - config list
 - config edit
-- prune
+- ~~prune~~
 - init
 
 ## Tests
