@@ -157,5 +157,5 @@ Please note that server validation will be properly implemented once it gets rew
 - Add `config` settings for the cache, such as max size, max entries, etc
 - ~~Show the clone progress in the GitResolver when it takes too long (with `git clone --progress`)~~
 - ~~Investigate why spawned `git` commands become orphan if `process.exit` is called~~
-- Add ability to clear runtime cache (for long-lived processes)
+- ~~Add ability to clear runtime cache (for long-lived processes)~~
 - Resolve issues tagged with `rewrite`
