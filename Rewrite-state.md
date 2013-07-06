@@ -149,8 +149,8 @@ Please note that server validation will be properly implemented once it gets rew
 
 - ~~Switch `fs` to `graceful-fs`~~
 - Complete the `bower-json` module implementation
-- ~Start the implementation of the `config` module in order to implement the config commands~
-- ~Complete the `bower-config` module implementation
+- ~~Start the implementation of the `config` module in order to implement the config commands~~
+- Complete the `bower-config` module implementation
 - Add commands completion
 - ~~Add command aliases~~
 - ~~Clear invalid links when running `bower cache clean`~~
