@@ -155,6 +155,7 @@ Please note that server validation will be properly implemented once it gets rew
 - ~~Add command aliases~~
 - ~~Clear invalid links when running `bower cache clean`~~
 - ~~Check for new package versions when running `bower list`~~
+- Implement progress on `GitHubResolver` and `UrlResolver` for cases in which it takes longer to download
 - Add `config` settings for the cache, such as max size, max entries, etc
 - ~~Show the clone progress in the GitResolver when it takes too long (with `git clone --progress`)~~
 - ~~Investigate why spawned `git` commands become orphan if `process.exit` is called~~
