@@ -155,9 +155,10 @@ Please note that server validation will be properly implemented once it gets rew
 - ~~Add command aliases~~
 - ~~Clear invalid links when running `bower cache clean`~~
 - ~~Check for new package versions when running `bower list`~~
-- Implement progress on `GitHubResolver` and `UrlResolver` for cases in which it takes longer to download
 - Add `config` settings for the cache, such as max size, max entries, etc
+- Make bower inter process aware, allowing for true parallelism: https://github.com/bower/bower/issues/596
 - ~~Show the clone progress in the GitResolver when it takes too long (with `git clone --progress`)~~
+- Implement progress on `GitHubResolver` and `UrlResolver` for cases in which it takes longer to download
 - ~~Investigate why spawned `git` commands become orphan if `process.exit` is called~~
 - ~~Add ability to clear runtime cache (for long-lived processes)~~
 - Resolve issues tagged with `rewrite`
