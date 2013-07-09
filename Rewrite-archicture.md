@@ -1,5 +1,3 @@
-# Bower rewrite
-
 ## Why?
 
 Bower code base is becoming unmanageable, especially at its core.
