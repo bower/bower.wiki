@@ -40,6 +40,8 @@ On large terminals, the output is more complete. Degrades gracefully for smaller
 
 Allows to specify the desired log level, including/excluding logging information based on it
 
+- Ability to pass `--config.*` to override runtime configuration
+
 - Many other general fixes, please checkout the GitHub [issues](https://github.com/bower/bower/issues) tagged with `fixed-rewrite`
 
 
