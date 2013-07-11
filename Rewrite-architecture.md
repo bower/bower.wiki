@@ -159,10 +159,6 @@ information about the installed package.
 
 If the Manager is already working, the promise is immediately rejected.
 
-`Manager#areCompatible(source, subject)`: Boolean
-
-TODO
-
 
 #### PackageRepository
 
