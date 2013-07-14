@@ -168,7 +168,7 @@ Please note that server validation will be properly implemented once it gets rew
 - ~~Implement progress on `GitHubResolver` and `UrlResolver` for cases in which it takes longer to download~~
   - ~~Made a separate [module](https://github.com/IndigoUnited/node-request-progress) to track progress when using mikeal/request~~
    
-![http://cl.ly/image/0M1A0N34242o](http://cl.ly/image/0M1A0N34242o)
+![http://f.cl.ly/items/1j2F3q3f1F013f2P1h1J/Screen%20Shot%202013-07-14%20at%203.12.47%20PM.png](http://f.cl.ly/items/1j2F3q3f1F013f2P1h1J/Screen%20Shot%202013-07-14%20at%203.12.47%20PM.png)
 
 - ~~Investigate why spawned `git` commands become orphan if `process.exit` is called~~
 - ~~Add ability to clear runtime cache (for long-lived processes)~~
