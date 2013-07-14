@@ -141,11 +141,16 @@ Please note that server validation will be properly implemented once it gets rew
 
 ## Tests
 
-- Add tests for every class except for the resolvers which are already done
+- Add tests for every architecture component except for the resolvers which are already done
+  - ~~resolverFactory~~
+  - ~~PackageRepository~~
+  - ~~ResolveCache~~
+  - Logger (in progress)
+  - Manager
+  - Project
 - Add commands tests
-- Add high level tests
-- Add tests for `registry-client` module
-- Add tests for the `bower-json` module
+- Add tests for `registry-client` module (in progress)
+- ~~Add tests for the `bower-json` module~~
 
 ## Other
 
