@@ -145,7 +145,7 @@ Please note that server validation will be properly implemented once it gets rew
   - ~~resolverFactory~~
   - ~~PackageRepository~~
   - ~~ResolveCache~~
-  - Logger (in progress)
+  - ~~Logger~~
   - Manager
   - Project
 - Add commands tests
