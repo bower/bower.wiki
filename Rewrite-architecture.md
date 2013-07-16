@@ -142,7 +142,7 @@ The `resolved` endpoints should contain the `package meta` and `canonical dir` i
 An additional `newly` key with a true value will mark the endpoint as a new dependency trying to be installed. This will cause:
 
 - A conflict to occur even if a resolution is set.  
-- If target is '*', it gets converted to ~version whenever possible.
+- The target to be converted from '*' to ~version whenever possible.
 
 The `resolutions` object will be updated as necessary.
 
