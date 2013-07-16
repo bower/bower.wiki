@@ -286,7 +286,7 @@ Returns the name.
 
 `Resolver#getTarget()`: String
 
-Returns the target.
+Returns the target. If this resolver does not support targets, it must return null.
 
 `Resolver#getTempDir()`: String
 
