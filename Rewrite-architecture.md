@@ -286,7 +286,7 @@ Returns the name.
 
 `Resolver#getTarget()`: String
 
-Returns the target. If this resolver does not support targets, it must return null.
+Returns the target.
 
 `Resolver#getTempDir()`: String
 
@@ -328,6 +328,11 @@ Throws an error if the resolver is not yet resolved.
 -----------
 
 ##### Public static functions
+
+`Resolver#isTargetable()`: Promise
+
+Checks if this resolver can resolve targets.
+By default this function resolves to `true`.
 
 `Resolver#versions(source)`: Promise
 
