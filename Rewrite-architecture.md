@@ -139,7 +139,11 @@ When a package is resolved, all its associated incompatible packages will also b
 All decomposed endpoints might contain a `dependants` key that will be used to display additional information
 on conflicts.    
 The `resolved` endpoints should contain the `package meta` and `canonical dir` information set.
-An additional `newly` key with a true value will cause a conflict to occur even if a resolution is set.   
+An additional `newly` key with a true value will mark the endpoint as a new dependency trying to be installed. This will cause:
+
+- A conflict to occur even if a resolution is set.  
+- If target is '*', it gets converted to ~version whenever possible.
+
 The `resolutions` object will be updated as necessary.
 
 If the Manager is already working, the promise is immediately rejected.
