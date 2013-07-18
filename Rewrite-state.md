@@ -101,6 +101,8 @@ It previously installed the specified version despite other dependencies requiri
 
 ## register
 
+- Since the registry only allows `git://` URLs, `git@github.com` and `https://github.com` get automatically converted to `git://github.com`. See [#629](https://github.com/bower/bower/issues/629).
+
 - Validates package before registering, guaranteeing that invalid packages are no longer registered
 
 ![http://f.cl.ly/items/0U1L042D1Y300L1m3c0w/Screen%20Shot%202013-06-28%20at%2010.03.07%20PM.png](http://f.cl.ly/items/0U1L042D1Y300L1m3c0w/Screen%20Shot%202013-06-28%20at%2010.03.07%20PM.png)
