@@ -109,13 +109,16 @@ It previously installed the specified version despite other dependencies requiri
 
 Please note that server validation will be properly implemented once it gets rewritten.
 
+
 ## cache list (new)
 
-- Shows a list of the cached packages
+Shows a list of the cached packages
+
 
 ## cache clean
 
 - Changed from `cache-clean` to `cache clean`
+
 
 ## list
 
@@ -128,6 +131,15 @@ Please note that server validation will be properly implemented once it gets rew
 - Shows a label on each linked package
 
 ![http://f.cl.ly/items/2j1K2S3e3H3T0b0k2z0X/Screen%20Shot%202013-06-28%20at%2010.00.45%20PM.png](http://f.cl.ly/items/2j1K2S3e3H3T0b0k2z0X/Screen%20Shot%202013-06-28%20at%2010.00.45%20PM.png)
+
+## prune (new)
+
+Uninstalls extraneous packages (that are installed but not referenced in the `bower.json`).
+
+## home (new)
+
+Opens a package homepage using your favorite browser.
+
 
 # To be done
 
