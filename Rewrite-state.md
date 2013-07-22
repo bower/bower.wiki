@@ -42,6 +42,8 @@ Allows to specify the desired log level, including/excluding logging information
 
 - Ability to pass `--config.*` to override runtime configuration
 
+- Folders used by Bower follow the XDG basedir spec: http://standards.freedesktop.org/basedir-spec/basedir-spec-latest.html
+
 - Many other general fixes, please checkout the GitHub [issues](https://github.com/bower/bower/issues) tagged with `fixed-rewrite`
 
 
