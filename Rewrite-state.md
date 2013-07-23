@@ -153,7 +153,7 @@ Opens a package homepage using your favorite browser.
 - config list
 - config edit
 - ~~prune~~
-- init
+- ~~init~~
 
 ## Tests
 
@@ -165,7 +165,7 @@ Opens a package homepage using your favorite browser.
   - Manager
   - Project
 - Add commands tests
-- Add tests for `registry-client` module (in progress)
+- ~~Add tests for `registry-client` module~~
 - ~~Add tests for the `bower-json` module~~
 
 ## Other
