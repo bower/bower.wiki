@@ -188,4 +188,4 @@ Opens a package homepage using your favorite browser.
 
 - ~~Investigate why spawned `git` commands become orphan if `process.exit` is called~~
 - ~~Add ability to clear runtime cache (for long-lived processes)~~
-- Resolve issues tagged with `rewrite`
+- ~~Resolve issues tagged with `rewrite`~~
