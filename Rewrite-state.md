@@ -171,7 +171,7 @@ Opens a package homepage using your favorite browser.
 ## Other
 
 - ~~Switch `fs` to `graceful-fs`~~
-- Complete the `bower-json` module implementation
+- ~~Complete the `bower-json` module implementation~~
 - ~~Start the implementation of the `bower-config` module in order to implement the config commands~~
 - Complete the `bower-config` module implementation
 - Add commands completion
