@@ -7,7 +7,7 @@
 The new architecture will allow us to iterate much faster.   
 It will also increase the number of contributors due to code readability.
 
-For a more detailed overview for the reasons and architecture behind the rewrite, please read its [details](https://github.com/bower/bower/tree/rewrite).
+For a more detailed overview for the reasons and architecture behind the rewrite, please read its [details](https://github.com/bower/bower/wiki/Rewrite-architecture).
 
 - Much faster overall
 
