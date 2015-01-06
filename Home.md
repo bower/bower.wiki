@@ -1,5 +1,4 @@
 - [[FAQ]]
-- [[Mentions]]
 - [[Meetings]]
 - [[Rewrite state]]
 - [[Rewrite architecture]]
