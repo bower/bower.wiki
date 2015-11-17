@@ -2,3 +2,4 @@
 - [[Meetings]]
 - [[Rewrite state]]
 - [[Rewrite architecture]]
+- [[Report a Bug]]
