@@ -41,3 +41,27 @@ Once the steps have been included in the body of the report, please add what the
 Attachments, or inline logs, can add a great deal of value to the report. Examples of attachments are screenshots, links to a video that shows the bug being reproduced, and lengthly log files. 
 
 Following the above when reporting a bug will increase the chances of the team reproducing the same issue and finding a way to resolve the issue.
+
+### Example
+
+> Short and descriptive example bug report title
+>
+> A summary of the issue and the browser/OS environment in which it occurs. If
+> suitable, include the steps required to reproduce the bug.
+>
+> 1. This is the first step
+> 2. This is the second step
+> 3. Further steps, etc.
+>
+> Expected
+> Description of the expected outcome
+>
+> Actual
+> Description of the actual outcome
+>
+> `<url>` - a link to the reduced test case
+>
+> Any other information you want to share that is relevant to the issue being
+> reported. This might include the lines of code that you have identified as
+> causing the bug, and potential solutions (and your opinions on their
+> merits).
