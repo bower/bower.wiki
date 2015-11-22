@@ -38,6 +38,13 @@ See: http://stackoverflow.com/a/15850125/64949
 
 #### How can I use Bower with only `https://` urls and not `git://`?
 
-You might want to use only `https://` git urls in some environments where the `git://` protocol is blocked.
+You might want to use only `https://` git urls in some environments where the `git://` protocol is blocked. There are multiple options to do so:
 
-See: http://stackoverflow.com/a/15684898/64949
+- via [Git](http://stackoverflow.com/a/15684898/64949):
+  - `git config --global url."https://".insteadOf git://`
+- via [CLI](http://bower.io/docs/config/):
+  - `--config.https-proxy=https://github.com`
+- via [environment variables](https://github.com/bower/spec/blob/master/config.md):
+  - `bower_https_proxy=https://github.com`
+- via [.bowerrc](https://github.com/bower/spec/blob/master/config.md#https-proxy):
+  - `"https-proxy" : "https://github.com"`
