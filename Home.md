@@ -1,7 +1,7 @@
 - [[Contributor Guidelines]]
 - [[FAQ]]
 - [[Meetings]]
-- [[Releasing bower]
+- [[Releasing bower]]
 - [[Report a Bug]]
 - [[Rewrite architecture]]
 - [[Rewrite state]]
