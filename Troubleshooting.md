@@ -19,7 +19,13 @@ To use Bower on Ubuntu, you might need to link `nodejs` to `node`:
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-## bower install issues
+## `bower install` issues
+
+#### “command not found”
+
+If you've run `npm install -g bower` and that completes with no errors but `bower install` throws a “command not found” error, bower is most likely not in your path
+
+See: http://stackoverflow.com/a/15850125/64949
 
 #### How can I use Bower with only `https://` urls and not `git://`?
 
