@@ -2,6 +2,8 @@
 
 # Bower's repositories
 
+Bower contributors support following repositories:
+
 - [bower/bower](https://github.com/bower/bower) Main `bower` tool you all know
 - [bower/config](https://github.com/bower/config) Used by `bower` to read `.bowerrc`
 - [bower/json](https://github.com/bower/json) Used by `bower` to read `bower.json`
@@ -14,6 +16,7 @@
 - [bower/search](https://github.com/bower/search) Front-end for search website [bower.io/search](http://bower.io/search)
 - [bower/search-server](https://github.com/bower/search-server) Back-end for search server
 - [bower/stats](https://github.com/bower/search) Front-end for stats of Bower [bower.io/stats](http://bower.io/stats)
+- Also any dependencies of above repositories
 
 
 # Issue Handling
