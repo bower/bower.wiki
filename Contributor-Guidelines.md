@@ -18,6 +18,13 @@ Bower contributors support following repositories:
 - [bower/stats](https://github.com/bower/search) Front-end for stats of Bower [bower.io/stats](http://bower.io/stats)
 - Also any dependencies of above repositories
 
+# Bower's infrastructure
+
+All services of Bower are hosted on Heroku:
+
+- bower.herokuapp.com - hosts registry of packages (name to url mappings)
+- bower-component-list.herokuapp.com - backend for [bower.io/search](http://bower.io/search)
+- bower-server-etl.herokuapp.com - backend for [bower.io/stats](http://bower.io/stats)
 
 # Issue Handling
 
