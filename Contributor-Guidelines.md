@@ -1,5 +1,21 @@
 > Contributing to Bower is greatly appreciated and we encourage everyone of any skill to offer their knowledge to improving the project
 
+# Bower's repositories
+
+- [bower/bower](https://github.com/bower/bower) Main `bower` tool you all know
+- [bower/config](https://github.com/bower/config) Used by `bower` to read `.bowerrc`
+- [bower/json](https://github.com/bower/json) Used by `bower` to read `bower.json`
+- [bower/endpoint-parser](https://github.com/bower/endpoint-parser) Used by `bower` to parse "dependencies" in bower.json
+- [bower/logger](https://github.com/bower/endpoint-parser) Used by `bower` to log things
+- [bower/decompress-zip](https://github.com/bower/endpoint-parser) Used by `bower` to decompress zip packages
+- [bower/spec](https://github.com/bower/spec) Specification of both `.bowerrc` and `bower.json`
+- [bower/registry](https://github.com/bower/registry) Bower's registry [bower.herokuapp.com](http://bower.herokuapp.com/packages)
+- [bower/bower.github.io](https://github.com/bower/bower.github.io) The main website [bower.io](http://bower.io)
+- [bower/search](https://github.com/bower/search) Front-end for search website [bower.io/search](http://bower.io/search)
+- [bower/search-server](https://github.com/bower/search-server) Back-end for search server
+- [bower/stats](https://github.com/bower/search) Front-end for stats of Bower [bower.io/stats](http://bower.io/stats)
+
+
 # Issue Handling
 
 ## Check the Labels
