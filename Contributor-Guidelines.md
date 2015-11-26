@@ -1,5 +1,3 @@
-> Contributing to Bower is greatly appreciated and we encourage everyone of any skill to offer their knowledge to improving the project
-
 # Bower's repositories
 
 Bower contributors support following repositories:
