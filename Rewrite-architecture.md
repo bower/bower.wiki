@@ -72,7 +72,7 @@ Here's an overview of the dependency resolve process:
 
 1. **INSTALL/UPDATE** - A set of endpoints is requested to be installed/updated, and these are passed to the `Manager`.
 
-2. **ANALIZE COMPONENTS FOLDER** - `Manager` starts by reading the `components folder` and understanding which packages are already installed.
+2. **ANALYZE COMPONENTS FOLDER** - `Manager` starts by reading the `components folder` and understanding which packages are already installed.
 
 3. **ENQUEUE ENDPOINTS** - For each endpoint that should be fetched, the `Manager` enqueues the `decomposed endpoints` in the `PackageRepository`. Some considerations:
     - If a package should be fetched or not depends on the following conditions:
