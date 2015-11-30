@@ -42,13 +42,13 @@ We suggest that you start small in the level that you choose and move forward if
 
 Ensure issue has enough information to allow a developer to replicate the issue on her machine. If the information provided is insufficient, respond with: 
 
-Please review https://github.com/bower/bower/blob/master/CONTRIBUTING.md#bug-reports and update this issue with more information.
+> Please review https://github.com/bower/bower/blob/master/CONTRIBUTING.md#bug-reports and update this issue with more information.
 
 ## Support Check
 
 We cannot provide user support for bower. Respond with:
 
-We cannot provide support for bower usage. Please review the documentation http://bower.io/ and/or http://stackoverflow.com/search?q=bower. 
+> We cannot provide support for bower usage. Please review the documentation http://bower.io/ and/or http://stackoverflow.com/search?q=bower. 
 
 ## Final Stage
 
