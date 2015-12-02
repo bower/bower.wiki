@@ -1,5 +1,3 @@
-# Bower's Style Guide
-
 ## Description
 
 This is a living document with coding conventions and rules to improve the writing and design of the Bower codebase.
