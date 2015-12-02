@@ -34,23 +34,24 @@ Good:
 function () {
 ```
 
-If a block needs to wrap to the next line, use a curly brace.  Don't
-use it if it doesn't.
+If a block needs to wrap to the next line, use a curly brace.
 
 Bad:
 
 ```javascript
-if (foo) { bar() }
+if (foo) { bar(); }
 while (foo)
-  bar()
+  bar();
 ```
 
 Good:
 
 ```javascript
-if (foo) bar()
+if (foo) {
+  bar();
+}
 while (foo) {
-  bar()
+  bar();
 }
 ```
 
@@ -66,7 +67,7 @@ var magicWords = [
   'abracadabra',
   'gesundheit',
   'ventrilo'
-]
+];
 ```
 
 ## Quotes
@@ -75,14 +76,14 @@ Use single quotes for all strings except to avoid escaping.
 Bad:
 
 ```javascript
-var notOk = "Just double quotes"
+var notOk = "Just double quotes";
 ```
 
 Good:
 
 ```javascript
-var ok = 'String contains "double" quotes'
-var alsoOk = "String contains 'single' quotes or apostrophe"
+var ok = 'String contains "double" quotes';
+var alsoOk = "String contains 'single' quotes or apostrophe";
 ```
 
 ## Whitespace
