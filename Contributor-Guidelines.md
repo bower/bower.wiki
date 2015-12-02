@@ -10,6 +10,7 @@ Bower contributors support following repositories:
 - [bower/decompress-zip](https://github.com/bower/decompress-zip) Used by `bower` to decompress zip packages
 - [bower/spec](https://github.com/bower/spec) Specification of both `.bowerrc` and `bower.json`
 - [bower/registry](https://github.com/bower/registry) Bower's registry [bower.herokuapp.com](http://bower.herokuapp.com/packages)
+- [bower/registry-client](https://github.com/bower/registry-client) Programmatic API for accessing registry, used by `bower`
 - [bower/bower.github.io](https://github.com/bower/bower.github.io) The main website [bower.io](http://bower.io)
 - [bower/search](https://github.com/bower/search) Front-end for search website [bower.io/search](http://bower.io/search)
 - [bower/search-server](https://github.com/bower/search-server) Back-end for search server
