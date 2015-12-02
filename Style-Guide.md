@@ -23,29 +23,36 @@ Curly braces belong on the same line as the thing that necessitates them.
 
 Bad:
 
+```javascript
     function ()
     {
+```
 
 Good:
 
+```javascript
   function () {
+```
 
 If a block needs to wrap to the next line, use a curly brace.  Don't
 use it if it doesn't.
 
 Bad:
 
+```javascript
     if (foo) { bar() }
     while (foo)
       bar()
+```
 
 Good:
 
+```javascript
     if (foo) bar()
     while (foo) {
       bar()
     }
-
+```
 
 ## Comma Last
 
@@ -54,23 +61,29 @@ across multiple lines, put the comma at the end of the current
 line. Also start the first element on a new line, after the first
 array bracket. End on the same indentation level as you started.
 
+```javascript
     var magicWords = [
       'abracadabra',
       'gesundheit',
       'ventrilo'
     ]
+```
 
 ## Quotes
 Use single quotes for all strings except to avoid escaping.
 
 Bad:
 
+```javascript
     var notOk = "Just double quotes"
+```
 
 Good:
 
+```javascript
     var ok = 'String contains "double" quotes'
     var alsoOk = "String contains 'single' quotes or apostrophe"
+```
 
 ## Whitespace
 
