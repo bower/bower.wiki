@@ -2,60 +2,47 @@
 
 ## Description
 
-Bower's code style stays true to convention, while still allowing for a good amount of
-flexibility. When contributing, you should write your code with respect to Bower's style.
+This is a living document with coding conventions and rules to improve the writing and design of the Bower codebase.
 
-We make use of [JSHint](http://jshint.com/) and [JSCS](http://jscs.info/). JSHint takes care
-of coding correctness, while JSCS focuses on coding style.
+> All code in any code-base should look like a single person typed it, no matter how many people contributed. – [Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
 
-Note: When JSCS finds code that does not adhere to the predefined rules, it will attempt to
-correct it automatically.
+Bower's code style stays true to convention, while still allowing for flexibility. When contributing, you should write your code following Bower's style.
 
-## Indentation
+We make use of [JSHint](http://jshint.com/) and [JSCS](http://jscs.info/). JSHint takes care of coding correctness, while JSCS focuses on coding style.
 
-Four-spaces.
-Configure your editor appropriately. We also have an `.editorconfig` file in the root of this repo, which you
-can use to set your editor's settings.
+## Table of Contents
 
-## Curly braces
+- [Blocks](#blocks)
+- [Commas](#commas)
+- [Semicolons](#semicolons)
+- [Strings](#strings)
+- [Whitespace](#whitespace)
+- [Functions](#functions)
+- [Naming Conventions](#naming-conventions)
+- [Comments](#comments)
 
-Curly braces belong on the same line as the thing that necessitates them.
+## Blocks
 
-Bad:
-
-```javascript
-function ()
-{
-```
-
-Good:
+Use braces with all multi-line blocks.
 
 ```javascript
-function () {
-```
+// bad
+if (foo)
+    return false;
 
-If a block needs to wrap to the next line, use a curly brace.
+// good
+if (foo) return true;
 
-Bad:
+// bad
+function foo() { return false; }
 
-```javascript
-if (foo) { bar(); }
-while (foo)
-  bar();
-```
-
-Good:
-
-```javascript
-if (foo) {
-  bar();
-}
-while (foo) {
-  bar();
+// good
+function foo() {
+    return true;
 }
 ```
 
-## Comma Last
+## Commas
 
 If there is a list of things separated by commas, and it wraps
 across multiple lines, put the comma at the end of the current
@@ -63,51 +50,236 @@ line. Also start the first element on a new line, after the first
 array bracket. End on the same indentation level as you started.
 
 ```javascript
+// bad
 var magicWords = [
-  'abracadabra',
-  'gesundheit',
-  'ventrilo'
+    'abracadabra'
+  , 'gesundheit'
+  , 'ventrilo'
+];
+
+// good
+var magicWords = [
+    'abracadabra',
+    'gesundheit',
+    'ventrilo'
 ];
 ```
 
-## Quotes
-Use single quotes for all strings except to avoid escaping.
+## Semicolons
 
-Bad:
+Yes.
 
 ```javascript
-var notOk = "Just double quotes";
+// bad
+(function() {
+  var name = 'Skywalker'
+  return name
+})()
+
+// good
+(function() {
+    var name = 'Skywalker';
+    return name;
+})();
 ```
 
-Good:
+## Strings
+
+Use single quotes for all strings except to avoid escaping.
 
 ```javascript
-var ok = 'String contains "double" quotes';
-var alsoOk = "String contains 'single' quotes or apostrophe";
+// bad
+var notOk = "Just double quotes"
+
+// good
+var ok = 'String contains "double" quotes'
+var alsoOk = "String contains 'single' quotes or apostrophe"
 ```
 
 ## Whitespace
 
-Don't leave trailing whitespace at the end of lines.  Don't indent empty
-lines.  Don't use more spaces than are helpful.
+Set your editor to the following settings to avoid common code inconsistencies and dirty diffs:
+
+- Use soft-tabs set to four spaces.
+- Trim trailing white space on save.
+- Set encoding to UTF-8.
+- Add new line at end of files.
+
+You can also install the [EditorConfig](http://editorconfig.org/) in your text editor, it will grab the settings from the `.editorconfig` in the root of this repo automatically.
 
 ## Functions
 
-Use named functions.  They make stack traces a lot easier to read.
+Never name a parameter arguments. This will take precedence over the arguments object that is given to every function scope.
 
-## Case, naming, etc.
+```javascript
+// bad
+function nope(name, options, arguments) {
+    // ...stuff...
+}
 
-Use `lowerCamelCase` for multiword identifiers when they refer to objects,
-functions, methods, properties, or anything not specified in this section.
+// good
+function yup(name, options, args) {
+    // ...stuff...
+}
+```
 
-Use `UpperCamelCase` for class names (things that you'd pass to "new") and
-multiword filenames.
+## Naming Conventions
 
-Use named functions.  They make stack traces easier to follow.
+Use `camelCase` when naming objects, functions, and instances.
 
-Use `CAPS_SNAKE_CASE` for constants, things that should never change
-and are rarely used.
+```javascript
+// bad
+var THISISMYOBJECT = {};
+var this_is_my_function = function() {};
 
-___
+// good
+var thisIsMyObject = {};
+var thisIsMyFunction = function() {};
+```
 
-Note: Some sections are referenced from [npm-coding-style](https://github.com/npm/npm/blob/835ae5a2c55164c111ac142ce50ff2dfad88799c/doc/misc/npm-coding-style.md).
+Use `PascalCase` when naming constructors, classes, and filenames.
+
+```javascript
+// bad
+function person(options) {
+    this.name = options.name;
+}
+
+var bad = new person({
+    name: 'john doe'
+});
+
+// good
+function Person(options) {
+    this.name = options.name;
+}
+
+var good = new Person({
+    name: 'john doe'
+});
+```
+
+Use a leading underscore `_` when naming private properties.
+
+```javascript
+// bad
+this.__firstName__ = 'John';
+this.firstName_ = 'John';
+
+// good
+this._firstName = 'John';
+```
+
+Name your functions. This is helpful for stack traces.
+
+```javascript
+// bad
+var log = function(msg) {
+    console.log("yo");
+};
+
+// good
+var log = function log(msg) {
+    console.log("yo");
+};
+```
+
+Use `CAPS_SNAKE_CASE` for symbolic constants.
+
+```javascript
+// bad
+apikey = "73b91e6e0f1ae12b73d8";
+
+// good
+API_KEY = "73b91e6e0f1ae12b73d8";
+```
+
+## Comments
+
+Use `/** ... */` for multi-line comments. Include a description, specify types and values for all parameters and return values.
+
+```javascript
+// bad
+// make() returns a new element
+// based on the passed in tag name
+//
+// @param {String} tag
+// @return {Element} element
+function make(tag) {
+
+    // ...stuff...
+
+    return element;
+}
+
+// good
+/**
+ * make() returns a new element
+ * based on the passed in tag name
+ *
+ * @param {String} tag
+ * @return {Element} element
+ */
+function make(tag) {
+
+    // ...stuff...
+
+    return element;
+}
+```
+
+Use `//` for single line comments. Place single line comments on a newline above the subject of the comment. Put an empty line before the comment.
+
+```javascript
+// bad
+var active = true;  // is current tab
+
+// good
+// is current tab
+var active = true;
+
+// bad
+function getType() {
+    console.log('fetching type...');
+    // set the default type to 'no type'
+    var type = this._type || 'no type';
+    
+    return type;
+    }
+
+// good
+function getType() {
+    console.log('fetching type...');
+    
+    // set the default type to 'no type'
+    var type = this._type || 'no type';
+    
+    return type;
+}
+```
+
+Prefixing your comments with `FIXME` or `TODO` helps other developers quickly understand if you're pointing out a problem that needs to be revisited, or if you're suggesting a solution to the problem that needs to be implemented. These are different than regular comments because they are actionable. The actions are `FIXME -- need to figure this out` or `TODO -- need to implement`.
+
+Use `// FIXME:` to annotate problems.
+
+```javascript
+function Calculator() {
+
+  // FIXME: shouldn't use a global here
+  total = 0;
+
+  return this;
+}
+```
+
+Use `// TODO:` to annotate solutions to problems.
+
+```javascript
+function Calculator() {
+
+  // TODO: total should be configurable by an options param
+  this.total = 0;
+
+  return this;
+}
+```
