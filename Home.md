@@ -1,4 +1,5 @@
 - [[Bower Tutorials]]
+- [[Code of Conduct]]
 - [[Contributor Guidelines]]
 - [[FAQ]]
 - [[Meetings]]
