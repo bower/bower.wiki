@@ -25,6 +25,14 @@ All services of Bower are hosted on Heroku:
 - bower-component-list.herokuapp.com - backend for [bower.io/search](http://bower.io/search)
 - bower-server-etl.herokuapp.com - backend for [bower.io/stats](http://bower.io/stats)
 
+# Pull Requests
+
+When adding a pull request, be sure to include information regarding the change that is part of the pull request. The meta information should include something along the lines of the following:
+
+- A `Code Reviewed by: Name <email>` line in the body of the commit message that list those who have reviewed the code you are committing.
+- A `Issue #<number>:` line that references the full GitHub URL of issue thread so it's easy to trace a commit back to the
+  conversation that led up to that change
+
 # Issue Handling
 
 ## Check the Labels
