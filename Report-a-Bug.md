@@ -8,7 +8,7 @@ A bug report should include the following when submitting:
 * Steps to Reproduce
 * Expected Results
 * Actual Results
-* Attachments or Links - Helpful Additional Information
+* (optional) Attachments or Links - Helpful Additional Information
 
 ## Required Components
 
