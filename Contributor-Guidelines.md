@@ -41,7 +41,7 @@ All services of Bower are hosted on Heroku:
 7. Ask and wait for a feedback from @bower/contributors 
 8. Fix your pull-request by pushing changes suggested by commenters on pull-request
 9. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
-10. Wait for :shipit: and merge from one of the committers
+10. Wait for :shipit: and merge from of Bower's committers
 
 Thank you!
 
