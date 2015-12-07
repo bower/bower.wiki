@@ -27,9 +27,10 @@ All services of Bower are hosted on Heroku:
 
 # Activities
 
-# Writing code
+## Writing code
 
 1. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
+ - You can also select issues based on difficulty level [beginner](https://github.com/bower/bower/labels/level%3Abeginner), [intermediate](https://github.com/bower/bower/labels/level%3Aintermediate), [advanced](https://github.com/bower/bower/labels/level%3Aadvanced)
 2. Make sure you can reproduce bug
 3. Write a failing test for this bug
   - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
@@ -44,20 +45,6 @@ All services of Bower are hosted on Heroku:
 10. Wait for :shipit: and merge from of Bower's committers
 
 Thank you!
-
-# Issue Handling
-
-## Check the Labels
-
-We have added three labels that we hope will get you straight into the issues that you would be interested in. When looking at issues with these tags, the tags represent the level of effort for the issue and what level of working with Bower and other Node applications one has.
-
-[`Level: Beginner`](https://github.com/bower/bower/labels/level%3Abeginner) : If you have not contributed to Bower, or any other open source project for that matter, this would be a great place to start. These issues have minimal effort that will allow someone to start contributing right away.
-
-[`Level: Intermediate`](https://github.com/bower/bower/labels/level%3Aintermediate) : Some of you have contributed to other open source projects, possibly Bower. These issues are perfect for you if you have contributed to open source and want an issue that has more complex effort than a beginner issue. Knowledge of Node and unit testing is important for this level and for [`Level: Advanced`](https://github.com/bower/bower/labels/level%3Aintermediate).
-
-[`Level: Advanced`](https://github.com/bower/bower/labels/level%3Aadvanced) : We do have issues that are always on the board for current version of Bower and upcoming releases. Here we need developers who are willing to dip deep into the issue, make the changes to get the actual result and show the passing test for the changes that is needed.
-
-We suggest that you start small in the level that you choose and move forward if you find yourself enjoying working on the Bower code base. 
 
 ## Information Check
 
