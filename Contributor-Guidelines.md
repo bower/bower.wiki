@@ -25,13 +25,25 @@ All services of Bower are hosted on Heroku:
 - bower-component-list.herokuapp.com - backend for [bower.io/search](http://bower.io/search)
 - bower-server-etl.herokuapp.com - backend for [bower.io/stats](http://bower.io/stats)
 
-# Pull Requests
+# Activities
 
-When adding a pull request, be sure to include information regarding the change that is part of the pull request. The meta information should include something along the lines of the following:
+# Writing code
 
-- A `Code Reviewed by: Name <email>` line in the body of the commit message that list those who have reviewed the code you are committing.
-- A `Issue #<number>:` line that references the full GitHub URL of issue thread so it's easy to trace a commit back to the
-  conversation that led up to that change
+1. Select one of the reproduced ([bugs](https://github.com/bower/bower/labels/bug))
+2. Make sure you can reproduce bug
+3. Write a failing test for this bug
+  - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
+  - you can run all the tests with `npm test`
+  - you can run single test with `mocha test/path/to/some_test.js`
+4. Fix this bug and make failing test pass
+5. Submit a pull request!
+6. Make sure all tests are passing on Travis and Appveyor, fix if necessary
+7. Ask and wait for a feedback from @bower/contributors 
+8. Fix your pull-request by pushing changes suggested by commenters on pull-request
+9. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
+10. Wait for :shipit: and merge from one of the committers
+
+Thank you!
 
 # Issue Handling
 
