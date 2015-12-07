@@ -48,7 +48,9 @@ Thank you!
 
 ## Labelling new issues
 
-It is important you follow all the steps for each selected issue. If you can follow all the steps, it's better leave issue intact.
+NOTE: You need to be a [contributor](http://goo.gl/forms/P1ndzCNoiG) to perform this task.
+
+It is important you follow all the steps for each selected issue. If you can follow all the steps, it's better leave the issue intact.
 
 1. Select [a random issue without label](https://github.com/bower/bower/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
 2. Is it a bug report? *Don't* mark it with `bug` label yet! We need to confirm it first
@@ -73,7 +75,9 @@ It is important you follow all the steps for each selected issue. If you can fol
 5. Is it a real discussion-like question?
   - Mark it with `question` tag and start a discussion
 
-# Posting to Twitter
+Awesome, you are done :dancer:
+
+## Posting to Twitter
 
 We agreed to follow some rules when posting through Twitter account:
 
