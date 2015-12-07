@@ -83,5 +83,5 @@ Breaking any of these rules will result in denied access to Twitter account.
 
 Only Bower's [committers](https://github.com/orgs/bower/teams/commiters) (i.e. active members of Bower organisation) can request access to Twitter account. Currently following people have access to Twitter account:
 
-- David DeSandro (david@desandro.com)
+- David DeSandro (desandrocodes@gmail.com)
 - Adam Stankiewicz (sheerun@sher.pl)
