@@ -29,7 +29,7 @@ All services of Bower are hosted on Heroku:
 
 # Writing code
 
-1. Select one of the reproduced ([bugs](https://github.com/bower/bower/labels/bug))
+1. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
 2. Make sure you can reproduce bug
 3. Write a failing test for this bug
   - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
