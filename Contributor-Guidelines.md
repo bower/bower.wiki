@@ -65,3 +65,23 @@ The issue has been reviewed and found to both provide sufficient information for
 
  - Label issue appropriately (bug, pull requests welcome etc)
  - Do not assign the issue to a contributor, instead /cc them e.g. `/cc @faceleg`
+
+# Posting to Twitter
+
+We agreed to follow some rules when posting through Twitter account:
+
+1. Above all — Use good judgement when posting. Bower has over 60K followers
+2. Keep it positive. Do not use Bower to defend, criticize, or take an opposing position. Use your own personal account for that kind of discussion.
+3. Liking/Favoriting is encouraged. Favoriting positive tweets about Bower is a nice way of interacting 1-on-1 with our users. It communicates Bower cares.  But avoid retweeting “compliment” tweets about Bower. Retweeting “I love Bower” isn’t that useful for our users.
+4. More tweets are better than no Tweets. It’s okay to:
+  - Tweet the same thing twice (Day 1: "new release”, Day 2: “We just released, featuring X”)
+  - Share fun Tweets. This one got a good amount of interaction: https://twitter.com/Fetoso/status/583462620319088641
+  - Compliment our competitors. If npm has a big release, or did something socially good, acknowledging that shows our good will.
+  - Reply to individuals. Use good judgement and keep it positive.
+
+Breaking any of these rules will result in denied access to Twitter account.
+
+Only Bower's [committers](https://github.com/orgs/bower/teams/commiters) (i.e. active members of Bower organisation) can request access to Twitter account. Currently following people have access to Twitter account:
+
+- David DeSandro (david@desandro.com)
+- Adam Stankiewicz (sheerun@sher.pl)
