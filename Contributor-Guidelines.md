@@ -46,24 +46,32 @@ All services of Bower are hosted on Heroku:
 
 Thank you!
 
-## Information Check
+## Labelling new issues
 
-Ensure issue has enough information to allow a developer to replicate the issue on her machine. If the information provided is insufficient, respond with: 
+It is important you follow all the steps for each selected issue. If you can follow all the steps, it's better leave issue intact.
 
-> Please review https://github.com/bower/bower/blob/master/CONTRIBUTING.md#bug-reports and update this issue with more information.
-
-## Support Check
-
-We cannot provide user support for bower. Respond with:
-
-> We cannot provide support for bower usage. Please review the documentation http://bower.io/ and/or http://stackoverflow.com/search?q=bower. 
-
-## Final Stage
-
-The issue has been reviewed and found to both provide sufficient information for a developer to work on or is an interested suggestion / question / comment.
-
- - Label issue appropriately (bug, pull requests welcome etc)
- - Do not assign the issue to a contributor, instead /cc them e.g. `/cc @faceleg`
+1. Select [a random issue without label](https://github.com/bower/bower/issues?q=is%3Aopen+is%3Aissue+no%3Alabel)
+2. Is it a bug report? *Don't* mark it with `bug` label yet! We need to confirm it first
+  - Did you see duplicate of this issue before? Link to it and close this issue
+  - Is this bug report detailed enough to reproduce? If not:
+    - Ask for more info, and link to [Report a Bug](https://github.com/bower/bower/wiki/Report-a-Bug)
+    - Mark this issue with `requires feedback` label
+  - Can you reproduce this error on your machine? If yes:
+    - Comment that you were able to reproduce and write more details if you can
+    - Mark it with a `bug` label!
+    - (optional) Are you able to judge the difficulty of fix?
+      - mark it with `level:beginner`, `level:intermediate` or `level:advanced`
+  - You cannot reproduce this issue because it is Windows-only?
+    - Mark it with `windows` label
+    - Mention our @bower/windows team
+3. Is it a feature request? Mark it with `enhancement` label and start discussion
+  - Most likely we don't need this feature ;-)
+  - Sometimes we do need this feature, so it's good to ask to specify it as much as possible
+4. Is it a support question?
+  - Respond to it if you can and consider adding new paragraph to [troubleshoot wiki](https://github.com/bower/bower/wiki/Troubleshooting)
+  - Close it. We don't need support question in issue tracker.
+5. Is it a real discussion-like question?
+  - Mark it with `question` tag and start a discussion
 
 # Posting to Twitter
 
