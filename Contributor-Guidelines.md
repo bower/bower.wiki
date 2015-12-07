@@ -44,7 +44,7 @@ All services of Bower are hosted on Heroku:
 9. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
 10. Wait for :shipit: and a merge action from one of Bower's committers
 
-Thank you!
+Thank you! :100: 
 
 ## Labelling new issues
 
