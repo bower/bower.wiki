@@ -29,20 +29,21 @@ All services of Bower are hosted on Heroku:
 
 ## Writing code
 
-1. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
+1. Fork and clone bower locally, run `npm install`, and make sure test are passing with `npm test`
+2. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
  - You can also select issues based on difficulty level [beginner](https://github.com/bower/bower/labels/level%3Abeginner), [intermediate](https://github.com/bower/bower/labels/level%3Aintermediate), [advanced](https://github.com/bower/bower/labels/level%3Aadvanced)
-2. Make sure you can reproduce bug
-3. Write a failing test for this bug
+3. Make sure you can reproduce bug
+4. Write a failing test for this bug
   - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
   - you can run all the tests with `npm test`
   - you can run single test with `mocha test/path/to/some_test.js`
-4. Fix this bug and make failing test pass
-5. Submit a pull request!
-6. Make sure all tests are passing on Travis and Appveyor, fix if necessary
-7. Ask and wait for a feedback from @bower/contributors 
-8. Fix your pull-request by pushing changes suggested by commenters on pull-request
-9. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
-10. Wait for :shipit: and a merge action from one of Bower's committers
+5. Fix this bug and make failing test pass
+6. Submit a pull request!
+7. Make sure all tests are passing on Travis and Appveyor, fix if necessary
+8. Ask and wait for a feedback from @bower/contributors 
+9. Fix your pull-request by pushing changes suggested by commenters on pull-request
+10. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
+11. Wait for :shipit: and a merge action from one of Bower's committers
 
 Thank you! :100: 
 
@@ -76,6 +77,20 @@ It is important you follow all the steps for each selected issue. If you can fol
   - Mark it with `question` tag and start a discussion
 
 Awesome, you are done :dancer:
+
+## Improving code coverage
+
+1. Fork and clone bower locally, run `npm install`, and make sure test are passing with `npm test`
+2. Select [one of the files with low coverage](https://coveralls.io/builds/4414684)
+3. Create a new local branch and design a test for the file you've selected in 1.
+  - preferably write integration tests in `test/commands` directory
+  - you can run single test with something like `mocha test/commands/list.js`
+  - before sending pull-request run all the tests with `npm test`
+4. Send a pull-request!
+5. Make sure all tests are passing on Travis and Appveyor, fix code/tests if necessary
+6. Send a pull-request!
+
+*Thank you* :metal:
 
 ## Posting to Twitter
 
