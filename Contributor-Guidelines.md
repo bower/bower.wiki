@@ -61,7 +61,7 @@ It is important you follow all the steps for each selected issue. If you can fol
   - Respond to it if you can and consider adding new paragraph to [troubleshoot wiki](https://github.com/bower/bower/wiki/Troubleshooting)
   - Close it. We don't need support question in issue tracker.
 5. Is it a real discussion-like question?
-  - Mark it with `question` tag and start a discussion
+  - Mark it with `question` or `discussion` tag and start actual discussion
 
 Awesome, you are done :dancer:
 
