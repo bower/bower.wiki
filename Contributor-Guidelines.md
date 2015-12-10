@@ -27,33 +27,6 @@ All services of Bower are hosted on Heroku:
 
 # Contributors Activities
 
-## Organizing contributors
-
-1. Think of a way you can make our contributors more organized and productive
-2. https://www.youtube.com/watch?v=UhRXn2NRiWI
-
-We'll move out the roadblocks to help you achieve it. Get started by emailing team@bower.io
-
-## Writing code
-
-1. Fork and clone bower locally, run `npm install`, and run tests with `npm test`
-2. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
- - You can also select issues based on difficulty level [beginner](https://github.com/bower/bower/labels/level%3Abeginner), [intermediate](https://github.com/bower/bower/labels/level%3Aintermediate), [advanced](https://github.com/bower/bower/labels/level%3Aadvanced)
-3. Make sure you can reproduce bug
-4. Write a failing test for this bug
-  - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
-  - you can run all the tests with `npm test`
-  - you can run single test with `mocha test/path/to/some_test.js`
-5. Fix this bug and make failing test pass
-6. Submit a pull request!
-7. Make sure all tests are passing on Travis and Appveyor, fix if necessary
-8. Ask and wait for a feedback from @bower/contributors 
-9. Fix your pull-request by pushing changes suggested by commenters on pull-request
-10. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
-11. Wait for :shipit: and a merge action from one of Bower's committers
-
-Thank you! :100: 
-
 ## Labelling new issues
 
 NOTE: You need to be a [contributor](http://goo.gl/forms/P1ndzCNoiG) to perform this task.
@@ -84,6 +57,33 @@ It is important you follow all the steps for each selected issue. If you can fol
   - Mark it with `question` tag and start a discussion
 
 Awesome, you are done :dancer:
+
+## Organizing contributors
+
+1. Think of a way you can make our contributors more organized and productive
+2. https://www.youtube.com/watch?v=UhRXn2NRiWI
+
+We'll move out the roadblocks to help you achieve it. Get started by emailing team@bower.io
+
+## Writing code
+
+1. Fork and clone bower locally, run `npm install`, and run tests with `npm test`
+2. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
+ - You can also select issues based on difficulty level [beginner](https://github.com/bower/bower/labels/level%3Abeginner), [intermediate](https://github.com/bower/bower/labels/level%3Aintermediate), [advanced](https://github.com/bower/bower/labels/level%3Aadvanced)
+3. Make sure you can reproduce bug
+4. Write a failing test for this bug
+  - you can find integrations tests in [test/commands](https://github.com/bower/bower/tree/master/test/commands)
+  - you can run all the tests with `npm test`
+  - you can run single test with `mocha test/path/to/some_test.js`
+5. Fix this bug and make failing test pass
+6. Submit a pull request!
+7. Make sure all tests are passing on Travis and Appveyor, fix if necessary
+8. Ask and wait for a feedback from @bower/contributors 
+9. Fix your pull-request by pushing changes suggested by commenters on pull-request
+10. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) and `git push --force` them
+11. Wait for :shipit: and a merge action from one of Bower's committers
+
+Thank you! :100: 
 
 ## Improving code coverage
 
