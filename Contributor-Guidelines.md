@@ -111,3 +111,18 @@ Only Bower's [committers](https://github.com/orgs/bower/teams/commiters) (i.e. a
 
 - David DeSandro (desandrocodes@gmail.com)
 - Adam Stankiewicz (sheerun@sher.pl)
+
+## Releasing bower
+
+NOTE: You need to member of [bower/release-managersb] team to do this task.
+
+All steps are important! Be careful!
+
+- [ ] Update CHANGELOG.md
+- [ ] Update version in package.json
+- [ ] Make sure all tests on CI are passing
+- [ ] `npm test`
+- [ ] `rm -rf node_modules && npm install --production`
+- [ ] Check bower works on dummy project
+- [ ] npm publish
+- [ ] Check second time published version works
