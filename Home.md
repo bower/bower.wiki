@@ -2,7 +2,7 @@
 - [[Code of Conduct]]
 - [[Contributor Guidelines]]
 - [[FAQ]]
-- [[Projects using Bower]]
+- [[Projects Using Bower]]
 - [[Report a Bug]]
 - [[Rewrite architecture]]
 - [[Rewrite state]]
