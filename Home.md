@@ -2,7 +2,6 @@
 - [[Code of Conduct]]
 - [[Contributor Guidelines]]
 - [[FAQ]]
-- [[Meetings]]
 - [[Releasing bower]]
 - [[Report a Bug]]
 - [[Rewrite architecture]]
