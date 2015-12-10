@@ -25,7 +25,7 @@ All services of Bower are hosted on Heroku:
 - bower-component-list.herokuapp.com - backend for [bower.io/search](http://bower.io/search)
 - bower-server-etl.herokuapp.com - backend for [bower.io/stats](http://bower.io/stats)
 
-# Activities
+# Contributors Activities
 
 ## Organizing contributors
 
@@ -98,6 +98,8 @@ Awesome, you are done :dancer:
 6. Send a pull-request!
 
 *Thank you* :metal:
+
+# Owners Activities
 
 ## Posting to Twitter
 
