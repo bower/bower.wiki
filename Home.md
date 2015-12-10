@@ -1,9 +1,1 @@
-- [[Bower Tutorials]]
-- [[Code of Conduct]]
-- [[Contributor Guidelines]]
-- [[FAQ]]
-- [[Projects Using Bower]]
-- [[Report a Bug]]
-- [[Rewrite architecture]]
-- [[Rewrite state]]
-- [[Troubleshooting]]
+---->
