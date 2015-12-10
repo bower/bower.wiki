@@ -1,7 +1,0 @@
-- [ ] Update CHANGELOG.md
-- [ ] Update version in package.json
-- [ ] Make sure all tests on CI are passing
-- [ ] `npm test`
-- [ ] `rm -rf node_modules && npm install --production`
-- [ ] Check bower works on dummy project
-- [ ] npm publish
