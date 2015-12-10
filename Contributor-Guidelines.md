@@ -32,7 +32,7 @@ All services of Bower are hosted on Heroku:
 1. Think of a way you can make our contributors more organized and productive
 2. https://www.youtube.com/watch?v=UhRXn2NRiWI
 
-We really want your help and we'll clear your way to achieve it. Just e-mail team@bower.io
+We'll move out the roadblocks to help you achieve it. Get started by emailing team@bower.io
 
 ## Writing code
 
