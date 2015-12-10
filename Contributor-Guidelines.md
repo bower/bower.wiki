@@ -29,7 +29,7 @@ All services of Bower are hosted on Heroku:
 
 ## Writing code
 
-1. Fork and clone bower locally, run `npm install`, and make sure test are passing with `npm test`
+1. Fork and clone bower locally, run `npm install`, and run tests with `npm test`
 2. Select one of the reproduced [bugs](https://github.com/bower/bower/labels/bug)
  - You can also select issues based on difficulty level [beginner](https://github.com/bower/bower/labels/level%3Abeginner), [intermediate](https://github.com/bower/bower/labels/level%3Aintermediate), [advanced](https://github.com/bower/bower/labels/level%3Aadvanced)
 3. Make sure you can reproduce bug
@@ -80,7 +80,7 @@ Awesome, you are done :dancer:
 
 ## Improving code coverage
 
-1. Fork and clone bower locally, run `npm install`, and make sure test are passing with `npm test`
+1. Fork and clone bower locally, run `npm install`, and run tests with `npm test`
 2. Select [one of the files with low coverage](https://coveralls.io/builds/4414684)
 3. Create a new local branch and design a test for the file you've selected in 1.
   - preferably write integration tests in `test/commands` directory
