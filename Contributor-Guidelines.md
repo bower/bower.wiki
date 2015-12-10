@@ -31,6 +31,9 @@ All services of Bower are hosted on Heroku:
 
 1. Think of a way you can make our contributors more organized and productive
 2. https://www.youtube.com/watch?v=UhRXn2NRiWI
+
+We'll move out the roadblocks to help you achieve it. Get started by emailing team@bower.io
+
 ## Labelling new issues
 
 NOTE: You need to be a [contributor](http://goo.gl/forms/P1ndzCNoiG) to perform this task.
@@ -61,8 +64,6 @@ It is important you follow all the steps for each selected issue. If you can fol
   - Mark it with `question` tag and start a discussion
 
 Awesome, you are done :dancer:
-
-We'll move out the roadblocks to help you achieve it. Get started by emailing team@bower.io
 
 ## Writing code
 
