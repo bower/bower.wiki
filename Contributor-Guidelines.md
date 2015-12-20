@@ -101,7 +101,7 @@ Thank you! :100:
 
 ## Writing code documentation
 
-TDOD
+TODO
 
 ## Adding [tests](https://github.com/bower/bower/labels/tests)
 
