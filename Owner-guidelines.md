@@ -6,7 +6,7 @@ NOTE: To perform this activity you need access to results of [this form](https:/
 1. Copy new member requests to second card in spreadsheet
 2. Add their github logins [@bower/contributors](https://github.com/orgs/bower/teams/contributors)
 3. Not that you invited them in spreadsheet
-4. Send following e-mail:
+4. Send following e-mail (improve this template if you can)
 
 > Hey,
 > 
