@@ -56,4 +56,4 @@ All steps are important! Be careful!
 
 # [Owner Guidelines](https://github.com/bower/bower/wiki/Owner-Guidelines)
 
-Follow the link above for instructions for owners of Bower (most meritorious and privileged members).
+Follow the link above for instructions for owners of Bower (privileged members).
