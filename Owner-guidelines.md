@@ -9,6 +9,5 @@
 > 
 > Could you also join our discord chat? https://discord.gg/0fFM7QF0Kpa8CIBN And please don't forget to install native client, so you are in touch with other contributors.
 > 
-> Thank you,
-> YOUR NAME
+> Regards
 ```
