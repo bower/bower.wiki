@@ -53,3 +53,7 @@ All steps are important! Be careful!
 - [ ] Check bower works on dummy project
 - [ ] npm publish
 - [ ] Check second time published version works
+
+# [Owner Guidelines](https://github.com/bower/bower/wiki/Owner-Guidelines)
+
+Follow the link above for instructions for owners of Bower (most meritorious and privileged members).
