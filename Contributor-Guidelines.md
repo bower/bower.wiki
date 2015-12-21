@@ -80,8 +80,9 @@ Awesome, you are done :dancer:
 7. Make sure all tests are passing on Travis and Appveyor, fix if necessary
 8. Ask and wait for a feedback from @bower/contributors 
 9. Fix your pull-request by pushing changes suggested by commenters on pull-request
-10. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) (`git fetch --all && git rebase -i origin/master`) and `git push --force` them
-11. Wait for :shipit: and a merge action from one of Bower's committers
+10. [Squash all your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) (`git fetch --all && git rebase -i origin/master`)
+11. `git push --force` your changes to pull request branch
+12. Wait for :shipit: and a merge action from one of Bower's committers
 
 Thank you! :100: 
 
