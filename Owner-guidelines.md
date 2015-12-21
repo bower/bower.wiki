@@ -1,5 +1,12 @@
 
-## Invitation e-mail template
+## Inviting new members
+
+NOTE: To perform this activity you need access to results of [this form](https://docs.google.com/forms/d/1i-Opb-uPdqUBBZQSbngv3Y3bfolG1gbBvtRLfxMnzRE/viewform?c=0&w=1). For now please e-mail sheerun@sher.pl for access.
+
+1. Copy new member requests to second card in spreadsheet
+2. Add their github logins [@bower/contributors](https://github.com/orgs/bower/teams/contributors)
+3. Not that you invited them in spreadsheet
+4. Send following e-mail:
 
 > Hey,
 > 
@@ -10,4 +17,5 @@
 > Could you also join our discord chat? https://discord.gg/0fFM7QF0Kpa8CIBN And please don't forget to install native client, so you are in touch with other contributors.
 > 
 > Regards
-```
+
+5. Note that you've sent an e-mail to them
