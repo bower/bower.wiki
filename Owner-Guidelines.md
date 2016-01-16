@@ -43,14 +43,17 @@ Only Bower's [committers](https://github.com/orgs/bower/teams/commiters) (i.e. a
 
 ## Releasing bower
 
-The "prepublish" script should guide you, but here are some things to do on each release:
+If you're ready, just type "npm publish".
+
+The "prepublish" script should guide you, but here are some TODO for each release:
 
 - [ ] Make sure you're using npm 3! We need dependency flattening for Windows (too long paths).
 - [ ] Update CHANGELOG.md
-- [ ] Update version in package.json
+- [ ] Bump version in package.json
 - [ ] Make sure all tests on CI are passing
-- [ ] `npm test`
-- [ ] `rm -rf node_modules && npm install --production`
-- [ ] Check bower works on dummy project
-- [ ] npm publish
-- [ ] Check second time published version works
+- [ ] Run `npm test`
+- [ ] Run `rm -rf node_modules && npm install --production`
+- [ ] Test bower on application in `test/sample` directory
+- [ ] Run `npm publish`
+- [ ] Check second time published version works!
+- [ ] If published version doesn't work or breaks compatibility, unpublish it!
