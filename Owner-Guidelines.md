@@ -47,6 +47,7 @@ NOTE: You need to member of [bower/release-managersb] team to do this task.
 
 All steps are important! Be careful!
 
+- [ ] Make sure you're using npm 3! We need dependency flattening for Windows (too long paths).
 - [ ] Update CHANGELOG.md
 - [ ] Update version in package.json
 - [ ] Make sure all tests on CI are passing
