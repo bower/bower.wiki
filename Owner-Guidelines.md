@@ -43,9 +43,7 @@ Only Bower's [committers](https://github.com/orgs/bower/teams/commiters) (i.e. a
 
 ## Releasing bower
 
-NOTE: You need to member of [bower/release-managersb] team to do this task.
-
-All steps are important! Be careful!
+The "prepublish" script should guide you, but here are some things to do on each release:
 
 - [ ] Make sure you're using npm 3! We need dependency flattening for Windows (too long paths).
 - [ ] Update CHANGELOG.md
