@@ -123,3 +123,8 @@ TODO
 ## Refactoring existing code
 
 TODO
+
+
+# [Owner Guidelines](https://github.com/bower/bower/wiki/Owner-Guidelines)
+
+Follow the link above for instructions for owners of Bower (privileged members).
