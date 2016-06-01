@@ -14,7 +14,6 @@ Bower contributors support following repositories:
 - [bower/bower.github.io](https://github.com/bower/bower.github.io) The main website [bower.io](http://bower.io)
 - [bower/search](https://github.com/bower/search) Front-end for search website [bower.io/search](http://bower.io/search)
 - [bower/search-server](https://github.com/bower/search-server) Back-end for search server
-- [bower/stats](https://github.com/bower/search) Front-end for stats of Bower [bower.io/stats](http://bower.io/stats)
 - Also any dependencies of above repositories
 
 # Bower's infrastructure
