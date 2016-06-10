@@ -2,16 +2,11 @@
 
 Bower contributors support following repositories:
 
+- [bower/bower.github.io](https://github.com/bower/bower.github.io) The main website [bower.io](http://bower.io)
 - [bower/bower](https://github.com/bower/bower) Main `bower` tool you all know
-- [bower/config](https://github.com/bower/config) Used by `bower` to read `.bowerrc`
-- [bower/json](https://github.com/bower/json) Used by `bower` to read `bower.json`
-- [bower/endpoint-parser](https://github.com/bower/endpoint-parser) Used by `bower` to parse "dependencies" in bower.json
-- [bower/logger](https://github.com/bower/logger) Used by `bower` to log things
-- [bower/decompress-zip](https://github.com/bower/decompress-zip) Used by `bower` to decompress zip packages
 - [bower/spec](https://github.com/bower/spec) Specification of both `.bowerrc` and `bower.json`
 - [bower/registry](https://github.com/bower/registry) Bower's registry [bower.herokuapp.com](http://bower.herokuapp.com/packages)
-- [bower/registry-client](https://github.com/bower/registry-client) Programmatic API for accessing registry, used by `bower`
-- [bower/bower.github.io](https://github.com/bower/bower.github.io) The main website [bower.io](http://bower.io)
+- [bower/decompress-zip](https://github.com/bower/decompress-zip) Used by `bower` to decompress zip packages
 
 # Bower's infrastructure
 
