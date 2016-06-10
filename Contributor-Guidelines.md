@@ -13,8 +13,6 @@ Bower contributors support following repositories:
 All services of Bower are hosted on Heroku:
 
 - bower.herokuapp.com - hosts registry of packages (name to url mappings)
-- bower-component-list.herokuapp.com - backend for [bower.io/search](http://bower.io/search)
-- bower-server-etl.herokuapp.com - backend for [bower.io/stats](http://bower.io/stats)
 
 # Contributors Activities
 
