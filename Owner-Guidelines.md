@@ -47,7 +47,7 @@ If you're ready, just type "npm publish".
 
 The "prepublish" script should guide you, but here are some TODO for each release:
 
-- [ ] Make sure you're using npm 3! We need dependency flattening for Windows (too long paths).
+- [ ] Make sure you're using yarn! We need dependency flattening and locking
 - [ ] Update CHANGELOG.md
 - [ ] Bump version in package.json
 - [ ] Make sure all tests on CI are passing
