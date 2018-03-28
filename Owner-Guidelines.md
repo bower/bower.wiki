@@ -48,11 +48,10 @@ If you're ready, just type "npm publish".
 The "prepublish" script should guide you, but here are some TODO for each release:
 
 - [ ] Make sure you're using yarn! We need dependency flattening and locking
-- [ ] Update CHANGELOG.md
 - [ ] Bump version in package.json
 - [ ] Make sure all tests on CI are passing
 - [ ] Run `npm test`
-- [ ] Run `rm -rf node_modules && npm install --production`
+- [ ] Run `rm -rf node_modules && yarn --production`
 - [ ] Test bower on application in `test/sample` directory
 - [ ] Run `npm publish`
 - [ ] Check second time published version works!
