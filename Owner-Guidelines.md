@@ -53,6 +53,6 @@ The "prepublish" script should guide you, but here are some TODO for each releas
 - [ ] Run `npm test`
 - [ ] Run `rm -rf node_modules && yarn --production`
 - [ ] Switch to node 0.10 and test bower on application in `test/sample` directory with: `../../bin/bower install`
-- [ ] Swithc back to node 8 and run `npm publish`
+- [ ] Switch back to node 8 and run `npm publish`
 - [ ] Check second time published version works!
 - [ ] If published version doesn't work or breaks compatibility, unpublish it!
